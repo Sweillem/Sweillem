@@ -48,14 +48,16 @@ Real-time chat over a local network, using WebSocket and HTTP side by side. My p
 <sub>Java, Spring Boot, WebSocket. Team of four</sub>
 </td>
 <td width="50%" valign="top">
-<a href="https://github.com/Ahmed360-coder/the-flying-hat-promo"><img src="assets/the-flying-hat.jpg" alt="Toy hedgehog, octopus, dog and bee in a park" width="100%"></a>
-<h3><a href="https://github.com/Ahmed360-coder/the-flying-hat-promo">The Flying Hat</a></h3>
-A 44-second animated advert: five toy creatures chase a runaway hat through real footage. The hedgehog is mine.
+<a href="https://github.com/Ahmed360-coder/16-bit-cpu-logisim"><img src="assets/16-bit-cpu.png" alt="Logisim circuit of the CPU: registers and memory on one bus, with a control unit" width="100%"></a>
+<h3><a href="https://github.com/Ahmed360-coder/16-bit-cpu-logisim">16-bit CPU</a></h3>
+A working processor built from gates and registers, with seven instructions, its own ALU and a hardwired control unit.
 <br><br>
-<sub>Blender, Audacity, Shotcut. Team of five</sub>
+<sub>Logisim, computer organization. Team of six</sub>
 </td>
 </tr>
 </table>
+
+Also: [The Flying Hat](https://github.com/Ahmed360-coder/the-flying-hat-promo), a 44-second animated advert made in Blender with four teammates.
 
 ## Tools
 
