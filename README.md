@@ -32,7 +32,7 @@ A 25-table SQL Server database and the website on top of it. I wrote the schema,
 <sub>SQL Server, T-SQL, ASP.NET Core. Team of five</sub>
 </td>
 <td width="50%" valign="top">
-<a href="https://github.com/Ahmed360-coder/smart-vending-machine-fpga"><img src="assets/vending-machine.jpg" alt="DE10-Lite board wired to sensors and servos" width="100%"></a>
+<a href="https://github.com/Ahmed360-coder/smart-vending-machine-fpga"><img src="assets/vending-machine.png" alt="Diagram: coin, tray and door sensors and buttons feed the FPGA, which drives two motors, a buzzer and four lights" width="100%"></a>
 <h3><a href="https://github.com/Ahmed360-coder/smart-vending-machine-fpga">Smart vending machine</a></h3>
 A vending machine run entirely by an FPGA. It charges you only after a sensor sees the product land in the tray.
 <br><br>
