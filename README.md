@@ -2,6 +2,8 @@
 
 I study Media Engineering and Technology at the German University in Cairo. Most of my work is TypeScript on the front and SQL underneath, and it usually starts from a real problem: a company site that needed rebuilding, or ordering food in a city the existing apps don't fit.
 
+**[See my portfolio](https://ahmedsweillem.vercel.app)**, where you can run the 16-bit CPU below in the page.
+
 ## Selected work
 
 <table>
@@ -52,7 +54,8 @@ Real-time chat over a local network, using WebSocket and HTTP side by side. My p
 <h3><a href="https://github.com/Sweillem/16-bit-cpu-logisim">16-bit CPU</a></h3>
 A working processor built from gates and registers, with seven instructions, its own ALU and a hardwired control unit.
 <br><br>
-<sub>Logisim, computer organization. Team of six</sub>
+<sub>Logisim, computer organization. Team of six</sub><br>
+<a href="https://ahmedsweillem.vercel.app/cpu/">Try it in the browser</a>
 </td>
 </tr>
 </table>
