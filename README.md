@@ -25,22 +25,12 @@ A full rebuild of the site of SWEILLEM Vitrified Clay Pipes Co., with a product 
 </tr>
 <tr>
 <td width="50%" valign="top">
-<a href="https://github.com/Ahmed360-coder/Fighter-Jet-Explorer"><img src="assets/fighter-jet-explorer.jpg" alt="Fighter Jet Explorer home page" width="100%"></a>
-<h3><a href="https://github.com/Ahmed360-coder/Fighter-Jet-Explorer">Fighter Jet Explorer</a></h3>
-25 fighters drawn to the same scale. Every figure carries its sources and says whether it is documented, disputed, estimated or unknown.
-<br><br>
-<sub>React, TypeScript, Vite</sub><br>
-<a href="https://fighter-jet-explorer.vercel.app">Open the site</a>
-</td>
-<td width="50%" valign="top">
 <a href="https://github.com/Ahmed360-coder/local-delivery-marketplace-db"><img src="assets/delivery-marketplace.jpg" alt="Customer home page of the delivery marketplace" width="100%"></a>
 <h3><a href="https://github.com/Ahmed360-coder/local-delivery-marketplace-db">Delivery marketplace database</a></h3>
 A 25-table SQL Server database and the website on top of it. I wrote the schema, zone management, business suspension and revenue reports.
 <br><br>
 <sub>SQL Server, T-SQL, ASP.NET Core. Team of five</sub>
 </td>
-</tr>
-<tr>
 <td width="50%" valign="top">
 <a href="https://github.com/Ahmed360-coder/smart-vending-machine-fpga"><img src="assets/vending-machine.jpg" alt="DE10-Lite board wired to sensors and servos" width="100%"></a>
 <h3><a href="https://github.com/Ahmed360-coder/smart-vending-machine-fpga">Smart vending machine</a></h3>
@@ -48,6 +38,8 @@ A vending machine run entirely by an FPGA. It charges you only after a sensor se
 <br><br>
 <sub>VHDL, Quartus, ModelSim. Team of five</sub>
 </td>
+</tr>
+<tr>
 <td width="50%" valign="top">
 <a href="https://github.com/Ahmed360-coder/kalemny-networks-project"><img src="assets/kalemny.jpg" alt="Kalemny desktop chat" width="100%"></a>
 <h3><a href="https://github.com/Ahmed360-coder/kalemny-networks-project">Kalemny</a></h3>
@@ -55,16 +47,21 @@ Real-time chat over a local network, using WebSocket and HTTP side by side. My p
 <br><br>
 <sub>Java, Spring Boot, WebSocket. Team of four</sub>
 </td>
+<td width="50%" valign="top">
+<a href="https://github.com/Ahmed360-coder/the-flying-hat-promo"><img src="assets/the-flying-hat.jpg" alt="Toy hedgehog, octopus, dog and bee in a park" width="100%"></a>
+<h3><a href="https://github.com/Ahmed360-coder/the-flying-hat-promo">The Flying Hat</a></h3>
+A 44-second animated advert: five toy creatures chase a runaway hat through real footage. The hedgehog is mine.
+<br><br>
+<sub>Blender, Audacity, Shotcut. Team of five</sub>
+</td>
 </tr>
 </table>
-
-Also: [The Flying Hat](https://github.com/Ahmed360-coder/the-flying-hat-promo), a 44-second animated advert made in Blender with four teammates.
 
 ## Tools
 
 | | |
 |---|---|
 | **Languages** | TypeScript, JavaScript, SQL, Java, Python, VHDL |
-| **Web** | Next.js, React, Tailwind CSS, Vite |
+| **Web** | Next.js, React, Tailwind CSS |
 | **Data and back end** | PostgreSQL, Supabase, SQL Server, Spring Boot |
 | **Everyday** | Git, Vercel, Playwright |
