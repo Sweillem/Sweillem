@@ -1,4 +1,4 @@
-<img src="assets/banner.jpg" alt="Ahmed Sweillem. I build web apps, the databases behind them, and now and then a machine." width="100%">
+<img src="assets/profile-banner.jpg" alt="Ahmed Sweillem. I build web apps, the databases behind them, and now and then a machine." width="100%">
 
 I study Media Engineering and Technology at the German University in Cairo. Most of my work is TypeScript on the front and SQL underneath, and it usually starts from a real problem: a company site that needed rebuilding, or ordering food in a city the existing apps don't fit.
 
